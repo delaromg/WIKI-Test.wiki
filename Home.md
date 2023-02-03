@@ -7,5 +7,5 @@ Welcome to the WIKI-Test wiki!
 * [User manual][usermanual]
 
 [home]: https://github.com/WIKI-Test/wiki/Home
-[techdocs]: https://github.com/WIKI-Test/wiki/Technical-documentation
-[usermanual]: https://github.com/WIKI-Test/wiki/User-manual
+[techdocs]: https://github.com/WIKI-Test/wiki/Testin2
+[usermanual]: https://github.com/WIKI-Test/wiki/Testing4
