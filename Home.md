@@ -5,5 +5,5 @@ Welcome to the WIKI-Test wiki!
 * [User manual][usermanual]
 
 [home]: https://github.com/delaromg/WIKI-Test/wiki/testing
-[techdocs]: https://github.com/WIKI-Test/wiki/testing2
-[usermanual]: https://github.com/WIKI-Test/wiki/testing4
+[techdocs]: https://github.com/delaromg/WIKI-Test/wiki/testing2
+[usermanual]: https://github.com/delaromg/WIKI-Test/wiki/testing4
