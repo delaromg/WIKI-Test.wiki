@@ -1,5 +1,7 @@
 Welcome to the WIKI-Test wiki!
 
+#testing 1
+#testing 2
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
